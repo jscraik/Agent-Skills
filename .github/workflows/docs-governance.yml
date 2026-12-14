@@ -43,7 +43,7 @@ jobs:
         with:
           python-version: "3.12"
 
-      - uses: jdx/mise-action@7a4e45a543138629540c9a1616d08632b893e492
+      - uses: jdx/mise-action@138657d3802327733c2c415677eb495ff96a46ca
         with:
           install: true
           install_args: vale
